@@ -1,0 +1,443 @@
+{
+  "planned_not_published": true,
+  "label": "PLANNED_NOT_PUBLISHED",
+  "exported_at": "2026-12-10T11:23:23.663866+00:00",
+  "campaign_revision": 2,
+  "requested_mix": {
+    "blog_post": 4,
+    "press_release": 2,
+    "video_script": 2
+  },
+  "validation": [],
+  "campaign": {
+    "title": "AsterCloud Data Summit",
+    "month": "2026-10",
+    "timezone": "Asia/Kolkata",
+    "event_date": "2026-10-15",
+    "description": "An online summit for small-business operations leaders on 15 October 2026.",
+    "objective": "Registrations, then enquiries",
+    "audience": "Operations leaders at small businesses",
+    "primary_cta": "Register for the summit",
+    "channels": [],
+    "verified_facts": [
+      "AsterCloud Data Summit",
+      "Online event",
+      "15 October 2026",
+      "For small-business operations leaders"
+    ],
+    "requested_mix": {
+      "blog_post": 4,
+      "press_release": 2,
+      "video_script": 2
+    },
+    "constraints": {
+      "no_weekends": true,
+      "embargo_date": "2026-10-10",
+      "blackout_dates": []
+    },
+    "schema_version": "campaign-plan.v1",
+    "id": "campaign-01a4a42087",
+    "status": "planned",
+    "strategy": {
+      "theme": "Practical data decisions for Operations leaders at small businesses",
+      "audience_journey": "Learn (pre-event education and announcement) > Attend (event-day orientation) > Follow up (recap and enquiries)",
+      "assumptions": [
+        "Only the supplied facts are treated as verified.",
+        "Planned dates are editorial recommendations, not scheduled publications.",
+        "Announcements wait until the embargo date 2026-10-10."
+      ]
+    },
+    "items": [
+      {
+        "id": "item-1443f868f2",
+        "content_type": "blog_post",
+        "working_title": "Why small teams struggle with data",
+        "planned_date": "2026-10-02",
+        "stage": "pre_event",
+        "channel": "blog",
+        "audience": "Operations leaders at small businesses",
+        "purpose": "Build awareness and drive registrations before the event (Why small teams struggle with data)",
+        "angle": "Name the problem operations leaders recognise, without announcing unverified event details.",
+        "key_points": [
+          "Where data pain shows up in daily operations",
+          "Why more tools rarely fix it",
+          "One question to ask first"
+        ],
+        "cta": "Register for the summit",
+        "success_indicator": "Registration clicks",
+        "generation_brief": "Write a blog post for Operations leaders at small businesses. Angle: Name the problem operations leaders recognise, without announcing unverified event details.. Cover: Where data pain shows up in daily operations; Why more tools rarely fix it; One question to ask first. Use only these supplied facts: AsterCloud Data Summit; Online event; 15 October 2026; For small-business operations leaders. Do not invent quotes, figures, names or results. End with the CTA: Register for the summit.",
+        "format_details": {},
+        "verified_facts": [
+          "AsterCloud Data Summit",
+          "Online event",
+          "15 October 2026",
+          "For small-business operations leaders"
+        ],
+        "verification_needed": [],
+        "depends_on_item_ids": [],
+        "status": "proposed",
+        "locked": false,
+        "workflow_id": null,
+        "revision": 1,
+        "draft_revision": null,
+        "created_at": "2026-12-10T11:23:23.624279Z",
+        "updated_at": "2026-12-10T11:23:23.624279Z",
+        "draft_stale": false
+      },
+      {
+        "id": "item-a64a8e5ca1",
+        "content_type": "blog_post",
+        "working_title": "A practical data roadmap",
+        "planned_date": "2026-10-06",
+        "stage": "pre_event",
+        "channel": "blog",
+        "audience": "Operations leaders at small businesses",
+        "purpose": "Build awareness and drive registrations before the event (A practical data roadmap)",
+        "angle": "Offer a small, practical first step and an open question that leads toward registration.",
+        "key_points": [
+          "Identify one decision",
+          "Find the data you already have",
+          "Start small and iterate"
+        ],
+        "cta": "Register for the summit",
+        "success_indicator": "Registration clicks",
+        "generation_brief": "Write a blog post for Operations leaders at small businesses. Angle: Offer a small, practical first step and an open question that leads toward registration.. Cover: Identify one decision; Find the data you already have; Start small and iterate. Use only these supplied facts: AsterCloud Data Summit; Online event; 15 October 2026; For small-business operations leaders. Do not invent quotes, figures, names or results. End with the CTA: Register for the summit.",
+        "format_details": {},
+        "verified_facts": [
+          "AsterCloud Data Summit",
+          "Online event",
+          "15 October 2026",
+          "For small-business operations leaders"
+        ],
+        "verification_needed": [],
+        "depends_on_item_ids": [],
+        "status": "proposed",
+        "locked": false,
+        "workflow_id": null,
+        "revision": 1,
+        "draft_revision": null,
+        "created_at": "2026-12-10T11:23:23.624279Z",
+        "updated_at": "2026-12-10T11:23:23.624279Z",
+        "draft_stale": false
+      },
+      {
+        "id": "item-380232ae63",
+        "content_type": "press_release",
+        "working_title": "AsterCloud Data Summit: official announcement",
+        "planned_date": "2026-10-12",
+        "stage": "pre_event",
+        "channel": "newsroom",
+        "audience": "Operations leaders at small businesses",
+        "purpose": "Build awareness and drive registrations before the event (AsterCloud Data Summit: official announcement)",
+        "angle": "Announce the event after the embargo using only supplied facts.",
+        "key_points": [
+          "Event name, date and online format",
+          "Who it is for",
+          "How to register"
+        ],
+        "cta": "Register for the summit",
+        "success_indicator": "Registration clicks",
+        "generation_brief": "Write a press release for Operations leaders at small businesses. Angle: Announce the event after the embargo using only supplied facts.. Cover: Event name, date and online format; Who it is for; How to register. Use only these supplied facts: AsterCloud Data Summit; Online event; 15 October 2026; For small-business operations leaders. Do not invent quotes, figures, names or results. End with the CTA: Register for the summit.",
+        "format_details": {
+          "announcement_type": "event announcement",
+          "embargo_date": "2026-10-10"
+        },
+        "verified_facts": [
+          "AsterCloud Data Summit",
+          "Online event",
+          "15 October 2026",
+          "For small-business operations leaders"
+        ],
+        "verification_needed": [
+          {
+            "field": "key_quote",
+            "reason": "No approved spokesperson quote was supplied; a quote must not be invented.",
+            "blocking": true
+          },
+          {
+            "field": "press_contact",
+            "reason": "No press contact was supplied.",
+            "blocking": true
+          },
+          {
+            "field": "company_boilerplate",
+            "reason": "No company boilerplate was supplied.",
+            "blocking": false
+          }
+        ],
+        "depends_on_item_ids": [],
+        "status": "proposed",
+        "locked": false,
+        "workflow_id": null,
+        "revision": 1,
+        "draft_revision": null,
+        "created_at": "2026-12-10T11:23:23.624279Z",
+        "updated_at": "2026-12-10T11:23:23.624279Z",
+        "draft_stale": false
+      },
+      {
+        "id": "item-9d849de5b5",
+        "content_type": "video_script",
+        "working_title": "AsterCloud Data Summit: registration explainer",
+        "planned_date": "2026-10-13",
+        "stage": "pre_event",
+        "channel": "YouTube",
+        "audience": "Operations leaders at small businesses",
+        "purpose": "Build awareness and drive registrations before the event (AsterCloud Data Summit: registration explainer)",
+        "angle": "A short, hook-led explainer on why to register.",
+        "key_points": [
+          "Hook question",
+          "One practical idea",
+          "Registration call to action"
+        ],
+        "cta": "Register for the summit",
+        "success_indicator": "Registration clicks",
+        "generation_brief": "Write a video script for Operations leaders at small businesses. Angle: A short, hook-led explainer on why to register.. Cover: Hook question; One practical idea; Registration call to action. Use only these supplied facts: AsterCloud Data Summit; Online event; 15 October 2026; For small-business operations leaders. Do not invent quotes, figures, names or results. End with the CTA: Register for the summit.",
+        "format_details": {
+          "video_type": "registration explainer",
+          "duration_target": "45 seconds",
+          "hook_style": "open question",
+          "scenes": "Hook; one practical idea; call to action",
+          "visual_direction": "Simple presenter shots with text overlays"
+        },
+        "verified_facts": [
+          "AsterCloud Data Summit",
+          "Online event",
+          "15 October 2026",
+          "For small-business operations leaders"
+        ],
+        "verification_needed": [
+          {
+            "field": "registration_link",
+            "reason": "No registration URL was supplied; do not invent one.",
+            "blocking": false
+          }
+        ],
+        "depends_on_item_ids": [],
+        "status": "proposed",
+        "locked": false,
+        "workflow_id": null,
+        "revision": 1,
+        "draft_revision": null,
+        "created_at": "2026-12-10T11:23:23.624279Z",
+        "updated_at": "2026-12-10T11:23:23.624279Z",
+        "draft_stale": false
+      },
+      {
+        "id": "item-7b980268f9",
+        "content_type": "video_script",
+        "working_title": "AsterCloud Data Summit: event-day orientation",
+        "planned_date": "2026-10-15",
+        "stage": "event_day",
+        "channel": "YouTube",
+        "audience": "Operations leaders at small businesses",
+        "purpose": "Help attendees get value on the day (AsterCloud Data Summit: event-day orientation)",
+        "angle": "Orient viewers on the day using only known facts.",
+        "key_points": [
+          "What is happening today",
+          "How to take part",
+          "Where to find more"
+        ],
+        "cta": "Register for the summit",
+        "success_indicator": "Event-day engagement",
+        "generation_brief": "Write a video script for Operations leaders at small businesses. Angle: Orient viewers on the day using only known facts.. Cover: What is happening today; How to take part; Where to find more. Use only these supplied facts: AsterCloud Data Summit; Online event; 15 October 2026; For small-business operations leaders. Do not invent quotes, figures, names or results. End with the CTA: Register for the summit.",
+        "format_details": {
+          "video_type": "event orientation",
+          "duration_target": "45 seconds",
+          "hook_style": "open question",
+          "scenes": "Hook; one practical idea; call to action",
+          "visual_direction": "Simple presenter shots with text overlays"
+        },
+        "verified_facts": [
+          "AsterCloud Data Summit",
+          "Online event",
+          "15 October 2026",
+          "For small-business operations leaders"
+        ],
+        "verification_needed": [],
+        "depends_on_item_ids": [],
+        "status": "proposed",
+        "locked": false,
+        "workflow_id": null,
+        "revision": 1,
+        "draft_revision": null,
+        "created_at": "2026-12-10T11:23:23.624279Z",
+        "updated_at": "2026-12-10T11:23:23.624279Z",
+        "draft_stale": false
+      },
+      {
+        "id": "item-67843c024c",
+        "content_type": "blog_post",
+        "working_title": "Recap plan",
+        "planned_date": "2026-10-19",
+        "stage": "post_event",
+        "channel": "blog",
+        "audience": "Operations leaders at small businesses",
+        "purpose": "Follow up and turn interest into enquiries (Recap plan)",
+        "angle": "Plan a recap; attendance, speaker quotes and outcomes stay unresolved until verified.",
+        "key_points": [
+          "What the summit set out to cover",
+          "Outcomes (to be supplied)",
+          "Where to go next"
+        ],
+        "cta": "Send us an enquiry",
+        "success_indicator": "Enquiries received",
+        "generation_brief": "Write a blog post for Operations leaders at small businesses. Angle: Plan a recap; attendance, speaker quotes and outcomes stay unresolved until verified.. Cover: What the summit set out to cover; Outcomes (to be supplied); Where to go next. Use only these supplied facts: AsterCloud Data Summit; Online event; 15 October 2026; For small-business operations leaders. Do not invent quotes, figures, names or results. End with the CTA: Send us an enquiry.",
+        "format_details": {},
+        "verified_facts": [
+          "AsterCloud Data Summit",
+          "Online event",
+          "15 October 2026",
+          "For small-business operations leaders"
+        ],
+        "verification_needed": [
+          {
+            "field": "event_outcomes",
+            "reason": "Results and outcomes of the event do not exist yet or were not supplied.",
+            "blocking": true
+          },
+          {
+            "field": "attendance_figures",
+            "reason": "Attendance has not been supplied.",
+            "blocking": true
+          },
+          {
+            "field": "speaker_quotes",
+            "reason": "No verified speaker quotes were supplied.",
+            "blocking": true
+          }
+        ],
+        "depends_on_item_ids": [
+          "item-7b980268f9"
+        ],
+        "status": "proposed",
+        "locked": false,
+        "workflow_id": null,
+        "revision": 1,
+        "draft_revision": null,
+        "created_at": "2026-12-10T11:23:23.624279Z",
+        "updated_at": "2026-12-10T11:23:23.624279Z",
+        "draft_stale": false
+      },
+      {
+        "id": "item-b4813080a4",
+        "content_type": "blog_post",
+        "working_title": "Practical lessons and next steps",
+        "planned_date": "2026-10-23",
+        "stage": "post_event",
+        "channel": "blog",
+        "audience": "Operations leaders at small businesses",
+        "purpose": "Follow up and turn interest into enquiries (Practical lessons and next steps)",
+        "angle": "Turn the topic into follow-up steps and invite enquiries; event-specific claims stay unresolved.",
+        "key_points": [
+          "Three practical next steps",
+          "Common first-week mistakes",
+          "How to get in touch"
+        ],
+        "cta": "Send us an enquiry",
+        "success_indicator": "Enquiries received",
+        "generation_brief": "Write a blog post for Operations leaders at small businesses. Angle: Turn the topic into follow-up steps and invite enquiries; event-specific claims stay unresolved.. Cover: Three practical next steps; Common first-week mistakes; How to get in touch. Use only these supplied facts: AsterCloud Data Summit; Online event; 15 October 2026; For small-business operations leaders. Do not invent quotes, figures, names or results. End with the CTA: Send us an enquiry.",
+        "format_details": {},
+        "verified_facts": [
+          "AsterCloud Data Summit",
+          "Online event",
+          "15 October 2026",
+          "For small-business operations leaders"
+        ],
+        "verification_needed": [
+          {
+            "field": "event_outcomes",
+            "reason": "Results and outcomes of the event do not exist yet or were not supplied.",
+            "blocking": true
+          },
+          {
+            "field": "attendance_figures",
+            "reason": "Attendance has not been supplied.",
+            "blocking": true
+          },
+          {
+            "field": "speaker_quotes",
+            "reason": "No verified speaker quotes were supplied.",
+            "blocking": true
+          }
+        ],
+        "depends_on_item_ids": [
+          "item-7b980268f9"
+        ],
+        "status": "proposed",
+        "locked": false,
+        "workflow_id": null,
+        "revision": 1,
+        "draft_revision": null,
+        "created_at": "2026-12-10T11:23:23.624279Z",
+        "updated_at": "2026-12-10T11:23:23.624279Z",
+        "draft_stale": false
+      },
+      {
+        "id": "item-666fd75a40",
+        "content_type": "press_release",
+        "working_title": "AsterCloud Data Summit: post-event news",
+        "planned_date": "2026-10-28",
+        "stage": "post_event",
+        "channel": "newsroom",
+        "audience": "Operations leaders at small businesses",
+        "purpose": "Follow up and turn interest into enquiries (AsterCloud Data Summit: post-event news)",
+        "angle": "Report the news angle once results, a quote and a contact are verified.",
+        "key_points": [
+          "What happened (only once verified)",
+          "Spokesperson quote (to be supplied)",
+          "Next steps and contact"
+        ],
+        "cta": "Send us an enquiry",
+        "success_indicator": "Enquiries received",
+        "generation_brief": "Write a press release for Operations leaders at small businesses. Angle: Report the news angle once results, a quote and a contact are verified.. Cover: What happened (only once verified); Spokesperson quote (to be supplied); Next steps and contact. Use only these supplied facts: AsterCloud Data Summit; Online event; 15 October 2026; For small-business operations leaders. Do not invent quotes, figures, names or results. End with the CTA: Send us an enquiry.",
+        "format_details": {
+          "announcement_type": "post-event news",
+          "embargo_date": "2026-10-10"
+        },
+        "verified_facts": [
+          "AsterCloud Data Summit",
+          "Online event",
+          "15 October 2026",
+          "For small-business operations leaders"
+        ],
+        "verification_needed": [
+          {
+            "field": "key_quote",
+            "reason": "No approved spokesperson quote was supplied; a quote must not be invented.",
+            "blocking": true
+          },
+          {
+            "field": "press_contact",
+            "reason": "No press contact was supplied.",
+            "blocking": true
+          },
+          {
+            "field": "company_boilerplate",
+            "reason": "No company boilerplate was supplied.",
+            "blocking": false
+          },
+          {
+            "field": "event_outcomes",
+            "reason": "Results and outcomes of the event do not exist yet or were not supplied.",
+            "blocking": true
+          }
+        ],
+        "depends_on_item_ids": [
+          "item-7b980268f9"
+        ],
+        "status": "proposed",
+        "locked": false,
+        "workflow_id": null,
+        "revision": 1,
+        "draft_revision": null,
+        "created_at": "2026-12-10T11:23:23.624279Z",
+        "updated_at": "2026-12-10T11:23:23.624279Z",
+        "draft_stale": false
+      }
+    ],
+    "revision": 2,
+    "created_at": "2026-12-10T11:23:23.622233Z",
+    "updated_at": "2026-12-10T11:23:23.636710Z"
+  }
+}

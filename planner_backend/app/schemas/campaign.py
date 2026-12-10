@@ -59,6 +59,7 @@ class CampaignItem(BaseModel):
     cta: str
     success_indicator: str = ""
     generation_brief: str
+    format_details: dict[str, str] = Field(default_factory=dict)  # e.g. duration_target, email_subject
     verified_facts: list[str] = Field(default_factory=list)
     verification_needed: list[VerificationGap] = Field(default_factory=list)
     depends_on_item_ids: list[str] = Field(default_factory=list)
